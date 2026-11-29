@@ -1423,10 +1423,11 @@ table.order tr.is-key td.who { color: var(--green-700); }
   letter-spacing: -.01em;
   cursor: pointer;
   box-shadow: 0 14px 26px -14px rgba(0, 0, 0, .55);
-  transition: background .2s, transform .2s, box-shadow .2s;
+  transition: background .2s, transform .25s, box-shadow .2s, opacity .25s, visibility .25s;
 }
 .kakao-fab svg { width: 20px; height: 20px; flex: 0 0 auto; }
 .kakao-fab:hover { background: #FFDF3F; transform: translateY(-1px); box-shadow: 0 16px 28px -14px rgba(0, 0, 0, .5); }
+.kakao-fab.is-away { opacity: 0; visibility: hidden; transform: translateY(10px); pointer-events: none; }
 
 .kakao-toast {
   position: fixed;

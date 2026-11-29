@@ -716,12 +716,28 @@
     });
   }
 
+  /* 모바일에서 히어로 버튼과 겹칠 때만 카톡 버튼을 잠시 접어 둡니다 */
+  var kakaoFab = document.querySelector('.kakao-fab');
+  var heroActions = document.querySelector('.hero-actions');
+  function syncFab() {
+    if (!kakaoFab || !heroActions) return;
+    var away = false;
+    if (window.matchMedia('(max-width: 620px)').matches) {
+      var r = heroActions.getBoundingClientRect();
+      var bandTop = window.innerHeight - 130;
+      away = r.bottom > bandTop && r.top < window.innerHeight;
+    }
+    kakaoFab.classList.toggle('is-away', away);
+  }
+
   var toTop = document.querySelector('.to-top');
   function onScroll() {
+    syncFab();
     if (!toTop) return;
     toTop.classList.toggle('is-visible', window.scrollY > 520);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', syncFab);
   onScroll();
   if (toTop) {
     toTop.addEventListener('click', function () {
