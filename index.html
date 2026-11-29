@@ -153,6 +153,19 @@
 <body id="top" spellcheck="false">
 <a class="skip-link" href="#main">본문 바로가기</a>
 
+<div class="notice-bar" role="region" aria-label="교회 공지">
+  <div class="wrap notice-bar-in">
+    <p class="nb-text">
+      <span class="nb-badge">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.6v4.8a1 1 0 0 0 1 1h2.1L12 19V5L7.1 8.8H5a1 1 0 0 0-1 .8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15.4 8.8a4.6 4.6 0 0 1 0 6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        공지
+      </span>
+      <span class="nb-full">주일오전예배 매주 오전 10시 30분 · 2026 표어 “일어나서 함께 가자” (아 2:10)</span>
+      <span class="nb-short">주일예배 오전 10:30 · 표어 “일어나서 함께 가자”</span>
+    </p>
+  </div>
+</div>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="옥계빛나교회 홈으로">
@@ -298,29 +311,38 @@
     </div>
   </nav>
 
+  <section class="verse-spot" aria-labelledby="memo-title">
+    <div class="wrap">
+      <div class="verse-spot-card reveal">
+        <p class="vs-label" id="memo-title">금주의 암송말씀</p>
+        <p class="vs-text">그러나 노아는 여호와께 은혜를 입었더라</p>
+        <p class="vs-cite">창세기 6:8 · 2026년 11월 8일 주보</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--cream" id="about" aria-labelledby="about-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="section-no">01 · 교회 소개</span>
         <h2 class="section-title" id="about-title">옥계빛나교회는 어떤 교회입니까?</h2>
-        <p class="section-lead">강릉시 옥계면 영밀길 138에 있는 기독교 대한하나님의성회 소속 교회입니다. 2020년 5월 31일 창립, 노은옥 목사가 담임으로 섬기며 김성록 장로가 함께 예배를 세워 갑니다.</p>
+        <p class="section-lead">강원특별자치도 강릉시 옥계면 영밀길 138에 있는 교회입니다. 2020년 5월 31일 창립, 노은옥 목사가 담임으로 섬깁니다.</p>
       </div>
 
       <div class="about-grid">
         <div class="prose reveal">
-          <p>예배는 경배찬양과 봉헌으로 시작해 신앙고백·찬송·합심기도·대표기도·성경봉독·말씀선포·축도로 이어집니다. 말씀 앞에 함께 서는 것을 교회의 중심에 둡니다.</p>
+          <p>말씀 앞에 함께 서는 것을 교회의 중심에 둡니다. 처음 오신 분도 편하게 예배에 참여하실 수 있습니다.</p>
         </div>
 
         <figure class="photo-frame reveal" style="--rd:.12s">
           <img src="img/entrance-church.jpg" width="1600" height="900" loading="lazy"
                alt="옥계빛나교회 예배당 측면과 입구. 나무 현판과 영밀길 138 도로명 표지판이 보이고, 뒤로 산이 이어진다.">
-          <span class="est-badge">EST. 2020</span>
           <figcaption class="photo-caption">영밀길 138, 예배당 입구.</figcaption>
         </figure>
       </div>
 
       <dl class="facts stagger">
-        <div class="fact-row reveal"><dt>교회명</dt><dd class="serif">기독교 대한하나님의성회 옥계빛나교회</dd></div>
+        <div class="fact-row reveal"><dt>교회명</dt><dd class="serif">옥계빛나교회</dd></div>
         <div class="fact-row reveal"><dt>교단</dt><dd>기독교 대한하나님의성회</dd></div>
         <div class="fact-row reveal"><dt>창립일</dt><dd>2020년 5월 31일</dd></div>
         <div class="fact-row reveal"><dt>담임목사</dt><dd>노은옥</dd></div>
@@ -348,7 +370,7 @@
       <div class="section-head reveal">
         <span class="section-no">02 · 예배와 말씀</span>
         <h2 class="section-title" id="worship-title">주일 예배는 언제, 어떤 순서로 드립니까?</h2>
-        <p class="section-lead">주일오전예배는 매주 주일 오전 10시 30분, 옥계빛나교회 예배당에서 드립니다. 노은옥 목사가 인도하고 김성록 장로가 대표기도로 섬깁니다.</p>
+        <p class="section-lead">주일오전예배는 매주 주일 오전 10시 30분, 옥계빛나교회 예배당에서 드립니다.</p>
       </div>
 
       <div class="worship-grid stagger">
@@ -363,38 +385,27 @@
           </dl>
         </div>
 
-        <div class="table-card reveal">
+        <div class="table-card order-card reveal">
           <div class="table-head">
             <h3>주일오전예배 순서</h3>
             <span>2026년 11월 8일 주보</span>
           </div>
-          <table class="order">
-            <caption>주일오전예배 순서와 담당</caption>
-            <thead>
-              <tr><th scope="col">순서</th><th scope="col">내용</th><th scope="col">담당</th></tr>
-            </thead>
-            <tbody>
-              <tr><td class="no">01</td><td>경배찬양</td><td class="who">다 같이</td></tr>
-              <tr><td class="no">02</td><td>봉헌</td><td class="who">다 같이</td></tr>
-              <tr><td class="no">03</td><td>신앙고백 <span class="sub">사도신경</span></td><td class="who">다 같이</td></tr>
-              <tr><td class="no">04</td><td>찬송 <span class="sub">15장 하나님의 크신 사랑</span></td><td class="who">다 같이</td></tr>
-              <tr><td class="no">05</td><td>합심기도</td><td class="who">다 같이</td></tr>
-              <tr><td class="no">06</td><td>대표기도</td><td class="who">김성록 장로</td></tr>
-              <tr><td class="no">07</td><td>성경봉독 <span class="sub">전 7:1~4, 고후 4:16~18, 13:5</span></td><td class="who">인도자</td></tr>
-              <tr class="is-key"><td class="no">08</td><td>말씀선포 <span class="sub">인생 성공자가 됩시다</span></td><td class="who">노은옥 목사</td></tr>
-              <tr><td class="no">09</td><td>찬송 <span class="sub">492장 잠시 세상에</span></td><td class="who">다 같이</td></tr>
-              <tr><td class="no">10</td><td>합심기도</td><td class="who">다 같이</td></tr>
-              <tr><td class="no">11</td><td>축복기도</td><td class="who">인도자</td></tr>
-              <tr><td class="no">12</td><td>광고</td><td class="who">인도자</td></tr>
-              <tr><td class="no">13</td><td>축도</td><td class="who">노은옥 목사</td></tr>
-            </tbody>
-          </table>
+          <ol class="order-flow">
+            <li><b>경배찬양 · 봉헌</b><span>다 같이</span></li>
+            <li><b>신앙고백 · 찬송</b><span>사도신경 · 15장 하나님의 크신 사랑</span></li>
+            <li><b>합심기도 · 대표기도</b><span>다 같이 · 김성록 장로</span></li>
+            <li><b>성경봉독</b><span>전 7:1~4, 고후 4:16~18, 13:5</span></li>
+            <li class="is-key"><b>말씀선포</b><span>노은옥 목사 · 인생 성공자가 됩시다</span></li>
+            <li><b>찬송 · 합심기도</b><span>492장 잠시 세상에</span></li>
+            <li><b>축복기도 · 광고 · 축도</b><span>인도자 · 노은옥 목사</span></li>
+          </ol>
+          <p class="order-hint">순서별 담당까지 자세히 알고 싶으시면 <button class="text-link" type="button" data-chat-open>안내 도우미</button>에게 물어보세요.</p>
         </div>
       </div>
       <p class="worship-note">광고 시간에는 “♡ 사랑하고 축복합니다 ♡”로 인사를 나눕니다.</p>
 
       <h3 class="subhead reveal" id="sermons">최근 주일 말씀</h3>
-      <div class="sermon-grid stagger">
+      <div class="sermon-grid sermon-grid--single stagger">
         <article class="sermon-main reveal">
           <p class="sermon-date">2026년 11월 8일 주일 · 주일오전예배</p>
           <h4 class="sermon-title"><a href="sermons/2026-11-08.html">인생 성공자가 됩시다</a></h4>
@@ -411,12 +422,6 @@
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </article>
-
-        <aside class="memo-card reveal" aria-label="금주의 암송말씀">
-          <p class="memo-label">금주의 암송말씀</p>
-          <p class="memo-verse">그러나 노아는 여호와께 은혜를 입었더라</p>
-          <p class="memo-cite">창세기 6:8 · 2026년 11월 8일 주보</p>
-        </aside>
       </div>
     </div>
   </section>
@@ -426,7 +431,7 @@
       <div class="section-head reveal">
         <span class="section-no">03 · 주보와 기도</span>
         <h2 class="section-title" id="bulletin-title">주보와 기도제목은 어디에서 확인할 수 있습니까?</h2>
-        <p class="section-lead">주보는 매주 주일 예배 때 발행하며, 이 페이지에 말씀·암송말씀·기도제목을 요약해 올립니다. 아래는 2026년 11월 8일 주보입니다.</p>
+        <p class="section-lead">주보는 매주 주일 예배 때 발행하며, 이 페이지에 말씀과 기도제목을 요약해 올립니다.</p>
       </div>
 
       <div class="bulletin-grid stagger">
@@ -439,10 +444,8 @@
             <div class="b-row2"><dt>예배</dt><dd>주일오전예배 · 오전 10시 30분</dd></div>
             <div class="b-row2"><dt>인도</dt><dd>노은옥 목사</dd></div>
             <div class="b-row2"><dt>말씀</dt><dd>인생 성공자가 됩시다 <span class="ref">전 7:1~4, 고후 4:16~18, 13:5</span></dd></div>
-            <div class="b-row2"><dt>암송</dt><dd>그러나 노아는 여호와께 은혜를 입었더라 <span class="ref">창 6:8</span></dd></div>
             <div class="b-row2"><dt>광고</dt><dd>♡ 사랑하고 축복합니다 ♡</dd></div>
           </dl>
-          <a class="btn btn-outline" href="sermons/2026-11-08.html">이 주일 설교 전문 보기</a>
         </div>
 
         <div>
@@ -464,10 +467,6 @@
           </div>
           <p class="prayer-src">2026년 11월 8일 주보에 실린 기도제목입니다.</p>
         </div>
-      </div>
-
-      <div class="notice reveal">
-        <strong>헌금 안내</strong> — 헌금은 주일오전예배의 봉헌 순서에 드립니다. 헌금자 명단은 개인정보 보호를 위해 온라인에 게시하지 않습니다.
       </div>
     </div>
   </section>
@@ -491,7 +490,7 @@
 
           <ul class="direction-list">
             <li>지도 앱 검색어는 ‘옥계빛나교회’ 또는 ‘강릉시 옥계면 영밀길 138’입니다.</li>
-            <li>예배당 앞 공터에 차량을 세울 수 있습니다.</li>
+            <li>주차·처음 방문 안내는 <button class="text-link" type="button" data-chat-open>안내 도우미</button>에게 바로 물어보실 수 있습니다.</li>
           </ul>
         </div>
 
@@ -603,9 +602,24 @@
   </div>
 </footer>
 
-<button class="kakao-fab" type="button" data-kakao-href="" aria-label="카카오톡으로 문의하기">
-  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-5.1 0-9.2 3.2-9.2 7.2 0 2.5 1.6 4.7 4 6.1l-.9 3.3c-.1.3.2.5.4.4l3.9-2.6c.6.1 1.2.1 1.8.1 5.1 0 9.2-3.2 9.2-7.2S17.1 3.2 12 3.2z" fill="currentColor"/></svg>
-  <span>카톡 문의</span>
+<nav class="action-bar" aria-label="빠른 안내">
+  <a class="ab-btn ab-worship" href="#worship">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5v17M7.5 8h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span>예배 안내</span>
+  </a>
+  <button class="ab-btn ab-kakao" type="button" data-kakao-href="" aria-label="카카오톡으로 문의하기">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-5.1 0-9.2 3.2-9.2 7.2 0 2.5 1.6 4.7 4 6.1l-.9 3.3c-.1.3.2.5.4.4l3.9-2.6c.6.1 1.2.1 1.8.1 5.1 0 9.2-3.2 9.2-7.2S17.1 3.2 12 3.2z" fill="currentColor"/></svg>
+    <span>카톡 문의</span>
+  </button>
+  <a class="ab-btn ab-way" href="#location">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.7"/></svg>
+    <span>오시는 길</span>
+  </a>
+</nav>
+
+<button class="chat-fab" type="button" data-chat-open aria-controls="chat-panel" aria-expanded="false" title="옥계빛나교회 안내 도우미 열기">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4.1c-4.6 0-8.3 2.9-8.3 6.5 0 2.1 1.2 3.9 3.1 5.1l-.8 2.7c-.1.35.3.6.6.42l3.2-2.05c.7.1 1.45.16 2.2.16 4.6 0 8.3-2.9 8.3-6.5S16.6 4.1 12 4.1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="8.6" cy="10.4" r=".95" fill="currentColor"/><circle cx="12" cy="10.4" r=".95" fill="currentColor"/><circle cx="15.4" cy="10.4" r=".95" fill="currentColor"/></svg>
+  <span class="cf-label">챗봇</span>
 </button>
 
 <button class="to-top" type="button" aria-label="맨 위로 이동">
@@ -620,6 +634,37 @@
   <p>예배 및 새가족 문의는 주일 예배 전후 현장 또는 1:1 오픈채팅 연결로 안내해 드립니다.</p>
   <button class="kt-close" type="button" aria-label="안내 닫기">×</button>
 </div>
+
+<div class="chat-scrim" id="chat-scrim" hidden></div>
+
+<section class="chat-panel" id="chat-panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" aria-hidden="true">
+  <div class="chat-head">
+    <span class="chat-dot" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.1c-4.6 0-8.3 2.9-8.3 6.5 0 2.1 1.2 3.9 3.1 5.1l-.8 2.7c-.1.35.3.6.6.42l3.2-2.05c.7.1 1.45.16 2.2.16 4.6 0 8.3-2.9 8.3-6.5S16.6 4.1 12 4.1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    </span>
+    <div class="chat-id">
+      <p class="chat-title" id="chat-title">옥계빛나교회 안내 도우미</p>
+      <p class="chat-sub">예배·위치·주차를 바로 안내해 드립니다</p>
+    </div>
+    <button class="chat-close" type="button" aria-label="안내 도우미 닫기">×</button>
+  </div>
+  <div class="chat-body" id="chat-body" role="log" aria-live="polite">
+    <div class="msg msg-bot">안녕하세요, 옥계빛나교회 <b>안내 도우미</b>입니다.<br>예배 시간·오시는 길·주차·헌금·주보를 짧게 여쭤보세요.</div>
+  </div>
+  <div class="chat-chips" id="chat-chips">
+    <button type="button" data-q="주일예배 시간은?">주일예배 시간은?</button>
+    <button type="button" data-q="예배 순서·담당자">예배 순서·담당자</button>
+    <button type="button" data-q="어떻게 찾아가나요?">어떻게 찾아가나요?</button>
+    <button type="button" data-q="주차·처음 방문 안내">주차·처음 방문 안내</button>
+    <button type="button" data-q="교단·담임목사님 소개">교단·담임목사님 소개</button>
+  </div>
+  <form class="chat-form" id="chat-form">
+    <input type="text" id="chat-input" placeholder="궁금한 것을 짧게 적어 주세요" autocomplete="off" aria-label="질문 입력">
+    <button type="submit" aria-label="보내기">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </form>
+</section>
 
 <script src="assets/vendor/leaflet/leaflet.js"></script>
 <script>
@@ -716,34 +761,146 @@
     });
   }
 
-  /* 모바일에서 히어로 버튼과 겹칠 때만 카톡 버튼을 잠시 접어 둡니다 */
-  var kakaoFab = document.querySelector('.kakao-fab');
-  var heroActions = document.querySelector('.hero-actions');
-  function syncFab() {
-    if (!kakaoFab || !heroActions) return;
-    var away = false;
-    if (window.matchMedia('(max-width: 620px)').matches) {
-      var r = heroActions.getBoundingClientRect();
-      var bandTop = window.innerHeight - 130;
-      away = r.bottom > bandTop && r.top < window.innerHeight;
-    }
-    kakaoFab.classList.toggle('is-away', away);
-  }
-
   var toTop = document.querySelector('.to-top');
   function onScroll() {
-    syncFab();
     if (!toTop) return;
     toTop.classList.toggle('is-visible', window.scrollY > 520);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', syncFab);
   onScroll();
   if (toTop) {
     toTop.addEventListener('click', function () {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
+
+  /* 안내 도우미 — 서버도 API도 쓰지 않는 규칙 기반 챗봇(비용 0원) */
+  var chatPanel = document.getElementById('chat-panel');
+  var chatBody = document.getElementById('chat-body');
+  var chatForm = document.getElementById('chat-form');
+  var chatInput = document.getElementById('chat-input');
+  var chatScrim = document.getElementById('chat-scrim');
+  var chatChips = document.getElementById('chat-chips');
+  var chatOpeners = document.querySelectorAll('[data-chat-open]');
+  var lastFocus = null;
+
+  var KB = [
+    {
+      k: ['순서', '담당', '진행', '프로그램'],
+      a: '주일오전예배는 모두 13순서로 드립니다.<br>① 경배찬양 ② 봉헌 ③ 신앙고백(사도신경) ④ 찬송 15장 ⑤ 합심기도 ⑥ 대표기도(김성록 장로) ⑦ 성경봉독 ⑧ 말씀선포(인생 성공자가 됩시다 · 노은옥 목사) ⑨ 찬송 492장 ⑩ 합심기도 ⑪ 축복기도 ⑫ 광고 ⑬ 축도'
+    },
+    {
+      k: ['주차', '차량', '파킹', '세울', '새가족', '처음', '방문'],
+      a: '예배당 앞 공터에 차량을 세울 수 있습니다.<br>처음 오시는 분은 편한 복장으로 오시면 되고, 예배 뒤 광고 시간에 ‘♡ 사랑하고 축복합니다 ♡’로 인사를 나눕니다.'
+    },
+    {
+      k: ['헌금', '봉헌', '십일조', '헌금함'],
+      a: '헌금은 주일오전예배의 봉헌 순서에 드립니다.<br>헌금자 명단은 개인정보 보호를 위해 온라인에 게시하지 않습니다.'
+    },
+    {
+      k: ['주보', '암송', '노아', '창세기', '기도제목'],
+      a: '주보는 매주 주일 예배 때 발행하며, 이 페이지 주보·기도 란에 말씀과 기도제목을 요약해 올립니다.<br>이번 주 암송말씀은 창세기 6:8 “그러나 노아는 여호와께 은해를 입었더라”입니다.'
+    },
+    {
+      k: ['교단', '목사', '장로', '담임', '소개', '누구'],
+      a: '기독교 대한하나님의성회 소속 <b>옥계빛나교회</b>입니다.<br>2020년 5월 31일 창립, 담임은 노은옥 목사, 장로는 김성록 장로입니다.'
+    },
+    {
+      k: ['위치', '주소', '찾아', '오시는', '지도', '어디', '길찾기', '거리'],
+      a: '강원특별자치도 강릉시 옥계면 영밀길 138(지번 산계3리)입니다.<br>지도 앱에서 ‘옥계빛나교회’로 검색하시면 되고, 이 페이지 <b>오시는 길</b>에서 네이버·카카오·구글 지도로 바로 연결됩니다.'
+    },
+    {
+      k: ['설교', '말씀', '본문', '성경'],
+      a: '최근 주일 말씀은 2026년 11월 8일 <b>‘인생 성공자가 됩시다’</b>(전 7:1~4, 고후 4:16~18, 13:5)입니다.<br>전문은 예배·설교 섹션의 ‘설교 전문 보기’에서 보실 수 있습니다.'
+    },
+    {
+      k: ['표어', '아가'],
+      a: '2026년 교회 표어는 “나의 사랑 나의 어여쁜 자야 일어나서 함께 가자”(아가 2:10)입니다.'
+    },
+    {
+      k: ['예배', '시간', '몇시', '몇 시', '언제', '10시', '10:30', '오전'],
+      a: '주일오전예배는 <b>매주 주일 오전 10시 30분</b>, 옥계빛나교회 예배당에서 드립니다.<br>노은옥 목사가 인도하고 김성록 장로가 대표기도로 섬깁니다.'
+    },
+    {
+      k: ['안녕', '반가', '하이', '도움'],
+      a: '반갑습니다. 예배 시간·예배 순서·오시는 길·주차·헌금·주보·교단을 안내해 드립니다. 아래 예시를 눌러 보셔도 됩니다.'
+    }
+  ];
+
+  var FALLBACK = '아직 그 질문에는 답을 준비하지 못했습니다. <b>예배 시간·예배 순서·오시는 길·주차·헌금·주보</b> 중에서 물어봐 주세요. 더 자세한 문의는 아래 <b>카톡 문의</b>로 이어 드립니다.';
+
+  function findAnswer(text) {
+    var q = text.replace(/\s+/g, ' ');
+    for (var i = 0; i < KB.length; i++) {
+      for (var j = 0; j < KB[i].k.length; j++) {
+        if (q.indexOf(KB[i].k[j]) > -1) return KB[i].a;
+      }
+    }
+    return null;
+  }
+
+  function addMsg(text, who) {
+    if (!chatBody) return;
+    var el = document.createElement('div');
+    el.className = 'msg ' + (who === 'user' ? 'msg-user' : 'msg-bot');
+    if (who === 'user') { el.textContent = text; } else { el.innerHTML = text; }
+    chatBody.appendChild(el);
+    chatBody.scrollTop = chatBody.scrollHeight;
+  }
+
+  function ask(text) {
+    var q = (text || '').trim();
+    if (!q) return;
+    addMsg(q, 'user');
+    var answer = findAnswer(q) || FALLBACK;
+    window.setTimeout(function () { addMsg(answer, 'bot'); }, 240);
+  }
+
+  function setChat(open) {
+    if (!chatPanel) return;
+    if (open) lastFocus = document.activeElement;
+    chatPanel.classList.toggle('is-open', open);
+    chatPanel.setAttribute('aria-hidden', String(!open));
+    if (chatScrim) chatScrim.hidden = !open;
+    Array.prototype.forEach.call(chatOpeners, function (b) {
+      b.setAttribute('aria-expanded', String(open));
+    });
+    document.documentElement.classList.toggle('chat-open', open);
+    if (open) {
+      window.setTimeout(function () {
+        if (chatInput) chatInput.focus({ preventScroll: true });
+      }, 140);
+    } else if (lastFocus && lastFocus.focus) {
+      lastFocus.focus({ preventScroll: true });
+    }
+  }
+
+  Array.prototype.forEach.call(chatOpeners, function (b) {
+    b.addEventListener('click', function () {
+      setChat(!chatPanel.classList.contains('is-open'));
+    });
+  });
+  if (chatPanel) {
+    var chatClose = chatPanel.querySelector('.chat-close');
+    if (chatClose) chatClose.addEventListener('click', function () { setChat(false); });
+  }
+  if (chatScrim) chatScrim.addEventListener('click', function () { setChat(false); });
+  if (chatChips) {
+    chatChips.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-q]');
+      if (b) ask(b.getAttribute('data-q'));
+    });
+  }
+  if (chatForm) {
+    chatForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      ask(chatInput ? chatInput.value : '');
+      if (chatInput) chatInput.value = '';
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && chatPanel && chatPanel.classList.contains('is-open')) setChat(false);
+  });
 
   /* scroll reveal — 카드·표어·설교 대지가 순서대로 떠오릅니다 */
   var revealItems = document.querySelectorAll('.reveal');
