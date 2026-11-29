@@ -2165,3 +2165,72 @@ table.order tr.is-key td.who { color: var(--green-700); }
   .js .reveal { opacity: 1 !important; transform: none !important; }
   .hero-glow, .hero-rays { display: none; }
 }
+
+/* ==========================================================================
+   v4 — 캐시 꼬임 대비 아이콘 안전장치 · 오시는 길/FAQ 바로 포커싱
+   ========================================================================== */
+
+/* 1) CSS 일부가 캐시·차단돼도 아이콘이 거대해지지 않게 */
+svg { max-width: 100%; }
+.nb-badge svg { width: 12px; height: 12px; }
+.brand-mark { width: 34px; height: 34px; }
+.hero-meta svg { width: 15px; height: 15px; }
+.btn svg { width: 16px; height: 16px; }
+.btn-kakao svg { width: 17px; height: 17px; }
+.quick-ico svg { width: 17px; height: 17px; }
+.ab-btn svg { width: 18px; height: 18px; }
+.chat-fab svg { width: 22px; height: 22px; }
+.chat-dot svg, .chat-form button svg { width: 17px; height: 17px; }
+.kakao-toast .kt-title svg { width: 16px; height: 16px; }
+.to-top svg { width: 18px; height: 18px; }
+
+@media (max-width: 620px) {
+  .quick-ico svg { width: 15px; height: 15px; }
+  .ab-btn svg { width: 17px; height: 17px; }
+  .chat-fab svg { width: 21px; height: 21px; }
+}
+
+/* 2) 오시는 길·FAQ — 도입문 없이 주소·지도·3버튼·질문으로 바로 */
+.section--loc,
+.section--faq { padding-top: clamp(26px, 4vw, 46px); }
+.loc-head { margin-bottom: clamp(16px, 2.4vw, 24px); }
+.loc-title { font-size: clamp(1.34rem, 2.7vw, 1.9rem); }
+.loc-grid {
+  display: grid;
+  grid-template-columns: 1.12fr .88fr;
+  gap: clamp(18px, 3vw, 34px);
+  align-items: start;
+}
+.loc-main { min-width: 0; }
+.loc-grid .map-wrap { height: clamp(300px, 40vw, 460px); }
+.loc-grid .addr-card {
+  background: #FFFDF8;
+  border: 1px solid #E4DBCB;
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-card);
+}
+.loc-grid .addr-rows { margin-top: 0; border-top: 0; }
+.loc-grid .map-acts { margin-top: 12px; }
+
+@media (max-width: 980px) {
+  .loc-grid { grid-template-columns: 1fr; }
+  .loc-grid .map-wrap { height: clamp(280px, 52vw, 380px); }
+  .loc-grid .addr-card { padding: 16px 18px; }
+}
+
+@media (max-width: 620px) {
+  .loc-grid .map-acts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .loc-grid .map-btn {
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    min-height: 66px;
+    padding: 8px 4px;
+    font-size: .79rem;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .loc-grid .map-btn .arr { display: none; }
+  .loc-grid .map-ico { width: 24px; height: 24px; font-size: .76rem; }
+}
