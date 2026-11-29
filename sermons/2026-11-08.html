@@ -150,10 +150,10 @@
 
   <div class="article-body">
     <div class="wrap">
-      <p class="article-lede reveal">크로노스에서 카이로스로, 웰빙에서 웰다이로, 은혜에서 은총으로. 2026년 11월 8일 주일오전예배에서 전도서 7:1~4와 고린도후서 4:16~18, 13:5를 본문으로 ‘인생 성공자가 됩시다’를 나눴습니다. 주보에 실린 다섯 대지를 그대로 정리했습니다.</p>
+      <p class="article-lede reveal">크로노스에서 카이로스로, 웰빙에서 웰다이로, 은혜에서 은총으로. 2026년 11월 8일 주보에 실린 다섯 대지를 그대로 정리했습니다.</p>
 
       <div class="notice reveal" style="margin-top:0">
-        <strong>이 글은</strong> 2026년 11월 8일 주보에 실린 설교 개요를 옮긴 요약입니다. 주보에 세부 항목이 있는 대지는 그 항목까지 적었고, 제목과 본문만 실린 대지는 그대로 두었습니다. 예배는 노은옥 목사가 인도하고 김성록 장로가 대표기도로 섬겼습니다. 설교 전문 영상과 음성은 준비되는 대로 이 페이지에 더하겠습니다.
+        <strong>2026년 11월 8일 주보</strong>에 실린 설교 개요를 옮긴 요약입니다. 예배는 노은옥 목사가 인도하고 김성록 장로가 대표기도로 섬겼습니다.
       </div>
 
       <section class="point-block reveal" aria-labelledby="p1">
@@ -286,9 +286,23 @@
   </div>
 </footer>
 
+<button class="kakao-fab" type="button" data-kakao-href="" aria-label="카카오톡으로 문의하기">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-5.1 0-9.2 3.2-9.2 7.2 0 2.5 1.6 4.7 4 6.1l-.9 3.3c-.1.3.2.5.4.4l3.9-2.6c.6.1 1.2.1 1.8.1 5.1 0 9.2-3.2 9.2-7.2S17.1 3.2 12 3.2z" fill="currentColor"/></svg>
+  <span>카톡 문의</span>
+</button>
+
 <button class="to-top" type="button" aria-label="맨 위로 이동">
   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </button>
+
+<div class="kakao-toast" id="kakao-toast" role="status" aria-live="polite">
+  <p class="kt-title">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-5.1 0-9.2 3.2-9.2 7.2 0 2.5 1.6 4.7 4 6.1l-.9 3.3c-.1.3.2.5.4.4l3.9-2.6c.6.1 1.2.1 1.8.1 5.1 0 9.2-3.2 9.2-7.2S17.1 3.2 12 3.2z" fill="currentColor"/></svg>
+    목사님 카카오톡 문의 연결 안내
+  </p>
+  <p>예배 및 새가족 문의는 주일 예배 전후 현장 또는 1:1 오픈채팅 연결로 안내해 드립니다.</p>
+  <button class="kt-close" type="button" aria-label="안내 닫기">×</button>
+</div>
 
 <script>
 (function () {
@@ -354,6 +368,35 @@
     }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
     Array.prototype.forEach.call(revealItems, function (el) { io.observe(el); });
     window.setTimeout(revealAll, 6000);
+  }
+
+  /* 카카오톡 문의 — data-kakao-href에 1:1 오픈채팅 주소가 들어오면 바로 연결됩니다 */
+  var kakaoBtns = document.querySelectorAll('[data-kakao-href]');
+  var kakaoToast = document.getElementById('kakao-toast');
+  var toastTimer = null;
+  function hideToast() {
+    if (!kakaoToast) return;
+    kakaoToast.classList.remove('is-open');
+    window.clearTimeout(toastTimer);
+  }
+  function showToast() {
+    if (!kakaoToast) return;
+    kakaoToast.classList.add('is-open');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(hideToast, 8000);
+  }
+  Array.prototype.forEach.call(kakaoBtns, function (el) {
+    el.addEventListener('click', function (e) {
+      var href = (el.getAttribute('data-kakao-href') || '').trim();
+      e.preventDefault();
+      if (href) { window.open(href, '_blank', 'noopener'); return; }
+      showToast();
+    });
+  });
+  if (kakaoToast) {
+    var toastClose = kakaoToast.querySelector('.kt-close');
+    if (toastClose) { toastClose.addEventListener('click', hideToast); }
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideToast(); });
   }
 
   var toTop = document.querySelector('.to-top');
